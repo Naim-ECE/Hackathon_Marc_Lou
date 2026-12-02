@@ -1,0 +1,18 @@
+# dependencies and build output
+node_modules/
+dist/
+.next/
+out/
+*.tsbuildinfo
+
+# environment files (templates are committed)
+.env
+.env.*
+!.env.example
+server/.env
+client/.env.local
+
+# misc
+.DS_Store
+*.log
+.vercel/

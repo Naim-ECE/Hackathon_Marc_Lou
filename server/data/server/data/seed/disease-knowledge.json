@@ -1,0 +1,233 @@
+[
+  {
+    "cropSlug": "rice",
+    "key": "bacterial-leaf-blight",
+    "nameEn": "Bacterial leaf blight",
+    "nameBn": "ব্যাকটেরিয়াল লিফ ব্লাইট (পাতা ঝলসানো)",
+    "cause": "Bacterium (Xanthomonas oryzae pv. oryzae)",
+    "symptoms": [
+      "Water-soaked streaks from leaf tips or edges",
+      "Streaks turn yellow then straw-coloured",
+      "Leaves dry and look scorched"
+    ],
+    "managementSteps": [
+      "Use clean, healthy seed and resistant varieties where available",
+      "Avoid excess nitrogen fertilizer; use balanced fertilizer",
+      "Drain the field when the disease is active and keep field clean of weeds and stubble",
+      "Avoid moving through wet infected fields",
+      "Ask the agriculture officer about approved control options"
+    ],
+    "datasetSource": "RiceLeafBD (Mendeley, doi:10.17632/kx9rx8p2mz.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "rice",
+    "key": "brown-spot",
+    "nameEn": "Brown spot",
+    "nameBn": "ব্রাউন স্পট (বাদামী দাগ)",
+    "cause": "Fungus (Bipolaris oryzae)",
+    "symptoms": [
+      "Oval brown spots with grey or whitish centres on leaves",
+      "Spots can also appear on grains",
+      "Severe cases cause leaf drying"
+    ],
+    "managementSteps": [
+      "Use healthy seed and treat seed as advised locally",
+      "Correct nutrient deficiency, especially potassium, with balanced fertilizer",
+      "Avoid water stress and keep the field weed-free",
+      "Remove infected crop residue after harvest"
+    ],
+    "datasetSource": "RiceLeafBD (Mendeley, doi:10.17632/kx9rx8p2mz.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "rice",
+    "key": "tungro",
+    "nameEn": "Tungro virus",
+    "nameBn": "টুংরো ভাইরাস",
+    "cause": "Virus spread by green leafhoppers",
+    "symptoms": [
+      "Yellow to orange-yellow leaves",
+      "Stunted plants and fewer tillers",
+      "Patchy spread in the field"
+    ],
+    "managementSteps": [
+      "Plant resistant varieties and synchronise planting in the area",
+      "Remove and destroy infected plants early",
+      "Control leafhopper vectors using locally recommended methods",
+      "Remove volunteer rice and weeds that host the virus"
+    ],
+    "datasetSource": "RiceLeafBD (Mendeley, doi:10.17632/kx9rx8p2mz.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "mango",
+    "key": "anthracnose",
+    "nameEn": "Anthracnose",
+    "nameBn": "অ্যানথ্রাকনোজ",
+    "cause": "Fungus (Colletotrichum species)",
+    "symptoms": [
+      "Dark, sunken spots on leaves, flowers and fruit",
+      "Blossom blight and flower drop in wet weather"
+    ],
+    "managementSteps": [
+      "Prune dead twigs and keep the canopy open for airflow",
+      "Collect and destroy fallen infected leaves and fruit",
+      "Avoid wetness stress at flowering",
+      "Use fungicide only as per label and agriculture officer advice"
+    ],
+    "datasetSource": "Mango Leaf Disease Dataset (Mendeley, doi:10.17632/7ghdbftp54.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "mango",
+    "key": "bacterial-canker",
+    "nameEn": "Bacterial canker",
+    "nameBn": "ব্যাকটেরিয়াল ক্যাঙ্কার",
+    "cause": "Bacterium (Xanthomonas citri pv. mangiferae)",
+    "symptoms": [
+      "Raised, angular dark spots on leaves",
+      "Spots may crack and ooze on stems and fruit"
+    ],
+    "managementSteps": [
+      "Prune and burn infected twigs, disinfect pruning tools",
+      "Avoid overhead wounding of leaves and fruit",
+      "Follow label and officer advice for copper-based products"
+    ],
+    "datasetSource": "Mango Leaf Disease Dataset (Mendeley, doi:10.17632/7ghdbftp54.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "mango",
+    "key": "cutting-weevil",
+    "nameEn": "Cutting weevil",
+    "nameBn": "কাটিং উইভিল",
+    "cause": "Insect (leaf-cutting weevil)",
+    "symptoms": [
+      "Young leaves cut or rolled",
+      "Damage concentrated on new flushes"
+    ],
+    "managementSteps": [
+      "Collect and destroy cut shoots and leaves",
+      "Gently shake branches to collect adult weevils and destroy them",
+      "Monitor new flushes closely",
+      "Ask the agriculture officer about timing of any treatment"
+    ],
+    "datasetSource": "Mango Leaf Disease Dataset (Mendeley, doi:10.17632/7ghdbftp54.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "mango",
+    "key": "die-back",
+    "nameEn": "Die back",
+    "nameBn": "ডাই ব্যাক",
+    "cause": "Fungus (Lasiodiplodia theobromae)",
+    "symptoms": [
+      "Twigs and branches dry from the tips downward",
+      "Dark discolouration under bark"
+    ],
+    "managementSteps": [
+      "Prune below the affected portion into healthy wood and burn the cuttings",
+      "Seal large cuts as advised locally",
+      "Avoid injuring branches and manage plant stress with proper irrigation and nutrition"
+    ],
+    "datasetSource": "Mango Leaf Disease Dataset (Mendeley, doi:10.17632/7ghdbftp54.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "mango",
+    "key": "gall-midge",
+    "nameEn": "Gall midge",
+    "nameBn": "গল মিজ",
+    "cause": "Insect (gall-forming midge)",
+    "symptoms": [
+      "Small raised galls or blisters on leaves",
+      "Leaf curling and deformation"
+    ],
+    "managementSteps": [
+      "Remove and destroy heavily galled leaves",
+      "Loosen soil under trees to expose pupae",
+      "Time any treatment to new flush on advice of the agriculture officer"
+    ],
+    "datasetSource": "Mango Leaf Disease Dataset (Mendeley, doi:10.17632/7ghdbftp54.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "mango",
+    "key": "powdery-mildew",
+    "nameEn": "Powdery mildew",
+    "nameBn": "পাউডারি মিলডিউ (সাদা গুঁড়া রোগ)",
+    "cause": "Fungus (Oidium mangiferae)",
+    "symptoms": [
+      "White powdery growth on flowers, young leaves and fruitlets",
+      "Flower drop and poor fruit set"
+    ],
+    "managementSteps": [
+      "Keep canopy open for airflow",
+      "Monitor from flowering and act early",
+      "Use fungicide only per label and officer advice"
+    ],
+    "datasetSource": "Mango Leaf Disease Dataset (Mendeley, doi:10.17632/7ghdbftp54.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "mango",
+    "key": "sooty-mould",
+    "nameEn": "Sooty mould",
+    "nameBn": "সুটি মোল্ড (কালো ছত্রাক)",
+    "cause": "Fungus growing on honeydew from sap-sucking insects",
+    "symptoms": [
+      "Black sooty coating on leaves",
+      "Reduced photosynthesis, weak growth"
+    ],
+    "managementSteps": [
+      "Control the sap-sucking insects (hoppers, scale) that produce honeydew",
+      "Prune to improve airflow",
+      "Wash leaves where practical"
+    ],
+    "datasetSource": "Mango Leaf Disease Dataset (Mendeley, doi:10.17632/7ghdbftp54.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "mango",
+    "key": "healthy",
+    "nameEn": "Healthy leaf",
+    "nameBn": "সুস্থ পাতা",
+    "cause": "None",
+    "symptoms": [
+      "No visible disease symptoms"
+    ],
+    "managementSteps": [
+      "Continue regular monitoring, balanced nutrition and clean orchard practices"
+    ],
+    "datasetSource": "Mango Leaf Disease Dataset (Mendeley, doi:10.17632/7ghdbftp54.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  },
+  {
+    "cropSlug": "rice",
+    "key": "healthy",
+    "nameEn": "Healthy leaf",
+    "nameBn": "সুস্থ পাতা",
+    "cause": "None",
+    "symptoms": [
+      "No visible disease symptoms"
+    ],
+    "managementSteps": [
+      "Continue regular monitoring and balanced fertilization"
+    ],
+    "datasetSource": "RiceLeafBD (Mendeley, doi:10.17632/kx9rx8p2mz.1)",
+    "reviewStatus": "NEEDS_AGRI_OFFICER_REVIEW",
+    "safetyNote": "Advisory only. Follow product label for any chemical. Consult the local Upazila Agriculture Officer (DAE) before spraying."
+  }
+]

@@ -1,0 +1,326 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  BUYER
+  AGENT
+  VENDOR
+  DRIVER
+  ADMIN
+}
+
+enum UserStatus {
+  ACTIVE
+  PENDING
+  SUSPENDED
+}
+
+enum ProductCategory {
+  SEED
+  FERTILIZER
+  PESTICIDE
+  FEED
+  TOOL
+}
+
+enum ListingStatus {
+  OPEN
+  RESERVED
+  SOLD
+  CANCELLED
+}
+
+enum BidStatus {
+  PENDING
+  ACCEPTED
+  REJECTED
+}
+
+enum OrderType {
+  INPUT
+  PRODUCE
+}
+
+enum OrderStatus {
+  CREATED
+  PAYMENT_PENDING
+  PAID
+  PICKED_UP
+  IN_TRANSIT
+  DELIVERED
+  CANCELLED
+}
+
+enum PaymentMethod {
+  COD
+  ONLINE
+}
+
+enum PaymentStatus {
+  INITIATED
+  SUCCESS
+  FAILED
+  CANCELLED
+}
+
+model Division {
+  id        Int        @id
+  name      String
+  bnName    String
+  lat       Float
+  lng       Float
+  districts District[]
+}
+
+model District {
+  id         Int       @id
+  divisionId Int
+  name       String
+  bnName     String
+  lat        Float
+  lng        Float
+  division   Division  @relation(fields: [divisionId], references: [id])
+  upazilas   Upazila[]
+
+  @@index([divisionId])
+}
+
+model Upazila {
+  id         Int      @id
+  districtId Int
+  name       String
+  bnName     String
+  district   District @relation(fields: [districtId], references: [id])
+
+  @@index([districtId])
+}
+
+model User {
+  id            String         @id @default(cuid())
+  firebaseUid   String         @unique
+  email         String         @unique
+  name          String
+  photoUrl      String?
+  phone         String?
+  role          Role           @default(BUYER)
+  status        UserStatus     @default(ACTIVE)
+  requestedRole Role?
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  vendorProfile VendorProfile?
+  products      Product[]
+  listings      Listing[]
+  bids          Bid[]
+  ordersBought  Order[]        @relation("OrderBuyer")
+  ordersSold    Order[]        @relation("OrderSeller")
+  ordersDriven  Order[]        @relation("OrderDriver")
+  prices        MarketPrice[]
+
+  @@index([role, status])
+}
+
+model VendorProfile {
+  id         String @id @default(cuid())
+  userId     String @unique
+  shopName   String
+  district   String
+  districtId Int?
+  upazila    String
+  address    String
+  lat        Float
+  lng        Float
+  user       User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Crop {
+  id       String        @id @default(cuid())
+  slug     String        @unique
+  nameEn   String
+  nameBn   String
+  category String
+  prices   MarketPrice[]
+  listings Listing[]
+}
+
+model MarketPrice {
+  id           String   @id @default(cuid())
+  cropId       String
+  district     String
+  districtId   Int?
+  pricePerKg   Decimal  @db.Decimal(10, 2)
+  source       String
+  isDemo       Boolean  @default(false)
+  recordedById String?
+  recordedAt   DateTime @default(now())
+  crop         Crop     @relation(fields: [cropId], references: [id])
+  recordedBy   User?    @relation(fields: [recordedById], references: [id], onDelete: SetNull)
+
+  @@unique([cropId, district, recordedAt, source])
+  @@index([cropId, district, recordedAt])
+}
+
+model Product {
+  id         String          @id @default(cuid())
+  vendorId   String
+  name       String
+  category   ProductCategory
+  brand      String?
+  unit       String
+  price      Decimal         @db.Decimal(10, 2)
+  stock      Int
+  batchNo    String?
+  imageUrls  String[]
+  verified   Boolean         @default(false)
+  isDemo     Boolean         @default(false)
+  lat        Float
+  lng        Float
+  district   String
+  districtId Int?
+  createdAt  DateTime        @default(now())
+  vendor     User            @relation(fields: [vendorId], references: [id], onDelete: Cascade)
+  orderItems OrderItem[]
+
+  @@index([category])
+  @@index([district])
+  @@index([vendorId])
+}
+
+model Listing {
+  id            String        @id @default(cuid())
+  agentId       String
+  farmerName    String
+  farmerPhone   String
+  cropId        String
+  quantityKg    Float
+  askPricePerKg Decimal       @db.Decimal(10, 2)
+  district      String
+  districtId    Int?
+  lat           Float
+  lng           Float
+  imageUrls     String[]
+  status        ListingStatus @default(OPEN)
+  isDemo        Boolean       @default(false)
+  createdAt     DateTime      @default(now())
+  agent         User          @relation(fields: [agentId], references: [id], onDelete: Cascade)
+  crop          Crop          @relation(fields: [cropId], references: [id])
+  bids          Bid[]
+  orders        Order[]
+
+  @@index([status, createdAt])
+  @@index([agentId])
+}
+
+model Bid {
+  id         String    @id @default(cuid())
+  listingId  String
+  buyerId    String
+  pricePerKg Decimal   @db.Decimal(10, 2)
+  quantityKg Float
+  status     BidStatus @default(PENDING)
+  createdAt  DateTime  @default(now())
+  listing    Listing   @relation(fields: [listingId], references: [id], onDelete: Cascade)
+  buyer      User      @relation(fields: [buyerId], references: [id], onDelete: Cascade)
+  order      Order?
+
+  @@index([listingId])
+  @@index([buyerId])
+}
+
+model Order {
+  id               String        @id @default(cuid())
+  type             OrderType
+  buyerId          String
+  sellerId         String
+  driverId         String?
+  status           OrderStatus   @default(CREATED)
+  paymentMethod    PaymentMethod
+  totalAmount      Decimal       @db.Decimal(12, 2)
+  commissionAmount Decimal       @db.Decimal(12, 2)
+  deliveryAddress  String
+  deliveryLat      Float?
+  deliveryLng      Float?
+  listingId        String?
+  bidId            String?       @unique
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+  buyer            User          @relation("OrderBuyer", fields: [buyerId], references: [id])
+  seller           User          @relation("OrderSeller", fields: [sellerId], references: [id])
+  driver           User?         @relation("OrderDriver", fields: [driverId], references: [id])
+  listing          Listing?      @relation(fields: [listingId], references: [id], onDelete: SetNull)
+  bid              Bid?          @relation(fields: [bidId], references: [id], onDelete: SetNull)
+  items            OrderItem[]
+  payments         Payment[]
+
+  @@index([buyerId])
+  @@index([sellerId])
+  @@index([driverId])
+  @@index([status])
+}
+
+model OrderItem {
+  id        String   @id @default(cuid())
+  orderId   String
+  productId String?
+  name      String
+  quantity  Float
+  unitPrice Decimal  @db.Decimal(10, 2)
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product   Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
+
+  @@index([orderId])
+}
+
+model Payment {
+  id             String        @id @default(cuid())
+  orderId        String
+  tranId         String        @unique
+  valId          String?
+  amount         Decimal       @db.Decimal(12, 2)
+  currency       String        @default("BDT")
+  status         PaymentStatus @default(INITIATED)
+  gatewayPayload Json?
+  createdAt      DateTime      @default(now())
+  order          Order         @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@index([orderId])
+}
+
+model DiseaseKnowledge {
+  id              String   @id @default(cuid())
+  cropSlug        String
+  key             String
+  nameEn          String
+  nameBn          String
+  cause           String
+  symptoms        String[]
+  managementSteps String[]
+  datasetSource   String
+  reviewStatus    String
+  safetyNote      String
+
+  @@unique([cropSlug, key])
+}
+
+model SmsLog {
+  id        String   @id @default(cuid())
+  to        String
+  body      String
+  direction String
+  createdAt DateTime @default(now())
+}
+
+model AiLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  type      String
+  prompt    String
+  response  String
+  createdAt DateTime @default(now())
+}
