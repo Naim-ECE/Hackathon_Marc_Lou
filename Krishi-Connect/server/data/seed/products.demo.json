@@ -1,0 +1,146 @@
+[
+ {
+  "name": "Hybrid Rice Seed (BRRI)",
+  "category": "SEED",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Potato Seed Tuber (Diamant)",
+  "category": "SEED",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Tomato Hybrid Seed",
+  "category": "SEED",
+  "unit": "packet",
+  "note": "Demo"
+ },
+ {
+  "name": "Brinjal Seed (Uttara)",
+  "category": "SEED",
+  "unit": "packet",
+  "note": "Demo"
+ },
+ {
+  "name": "Maize Hybrid Seed",
+  "category": "SEED",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Mustard Seed (BARI Sarisha-14)",
+  "category": "SEED",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Urea Fertilizer",
+  "category": "FERTILIZER",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "TSP Fertilizer",
+  "category": "FERTILIZER",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "MoP (Potash) Fertilizer",
+  "category": "FERTILIZER",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "DAP Fertilizer",
+  "category": "FERTILIZER",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Gypsum Fertilizer",
+  "category": "FERTILIZER",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Organic Compost",
+  "category": "FERTILIZER",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Neem-based Bio Pesticide",
+  "category": "PESTICIDE",
+  "unit": "litre",
+  "note": "Demo"
+ },
+ {
+  "name": "Fungicide (copper based)",
+  "category": "PESTICIDE",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Insecticide (general purpose)",
+  "category": "PESTICIDE",
+  "unit": "litre",
+  "note": "Demo"
+ },
+ {
+  "name": "Sticky Insect Trap",
+  "category": "PESTICIDE",
+  "unit": "pack",
+  "note": "Demo"
+ },
+ {
+  "name": "Broiler Starter Feed",
+  "category": "FEED",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Layer Feed",
+  "category": "FEED",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Cattle Feed Concentrate",
+  "category": "FEED",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Fish Feed (Tilapia)",
+  "category": "FEED",
+  "unit": "kg",
+  "note": "Demo"
+ },
+ {
+  "name": "Hand Sprayer 16L",
+  "category": "TOOL",
+  "unit": "piece",
+  "note": "Demo"
+ },
+ {
+  "name": "Sickle (Hasua)",
+  "category": "TOOL",
+  "unit": "piece",
+  "note": "Demo"
+ },
+ {
+  "name": "Spade (Kodal)",
+  "category": "TOOL",
+  "unit": "piece",
+  "note": "Demo"
+ },
+ {
+  "name": "Irrigation Pipe 50m",
+  "category": "TOOL",
+  "unit": "piece",
+  "note": "Demo"
+ }
+]

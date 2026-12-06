@@ -1,0 +1,172 @@
+[
+ {
+  "cropSlug": "potato",
+  "key": "late_blight",
+  "nameEn": "Late blight",
+  "nameBn": "আলুর লেট ব্লাইট",
+  "cause": "Fungus-like pathogen (Phytophthora infestans) favoured by cool, humid, rainy weather",
+  "symptoms": [
+   "Dark water-soaked patches on leaves",
+   "White fuzzy growth under leaves in humid mornings",
+   "Rapid browning and collapse of foliage",
+   "Brown firm rot on tubers"
+  ],
+  "managementSteps": [
+   "Remove and bury badly infected plants away from the field",
+   "Avoid overhead irrigation and irrigate in the morning",
+   "Use certified disease-free seed tubers next season",
+   "Rotate with non-solanaceous crops",
+   "Contact the Upazila Agriculture Officer for locally approved fungicide advice"
+  ],
+  "datasetSource": "Curated draft from public extension guidance (not yet expert reviewed)",
+  "reviewStatus": "DRAFT",
+  "safetyNote": "Advisory only. Confirm with your Upazila Agriculture Officer before applying any treatment; follow the product label and wear protective gear."
+ },
+ {
+  "cropSlug": "potato",
+  "key": "early_blight",
+  "nameEn": "Early blight",
+  "nameBn": "আলুর আর্লি ব্লাইট",
+  "cause": "Fungus (Alternaria solani), common on stressed or older plants",
+  "symptoms": [
+   "Brown spots with concentric rings on older leaves",
+   "Yellowing around spots",
+   "Leaves dry and drop from the bottom up"
+  ],
+  "managementSteps": [
+   "Remove infected lower leaves",
+   "Keep plants well fed and watered to reduce stress",
+   "Rotate crops and remove crop residue after harvest",
+   "Ask the Upazila Agriculture Officer about approved treatments"
+  ],
+  "datasetSource": "Curated draft from public extension guidance (not yet expert reviewed)",
+  "reviewStatus": "DRAFT",
+  "safetyNote": "Advisory only. Confirm with your Upazila Agriculture Officer before applying any treatment; follow the product label and wear protective gear."
+ },
+ {
+  "cropSlug": "rice",
+  "key": "blast",
+  "nameEn": "Rice blast",
+  "nameBn": "ধানের ব্লাস্ট",
+  "cause": "Fungus (Magnaporthe oryzae), favoured by high humidity and heavy nitrogen use",
+  "symptoms": [
+   "Diamond-shaped grey-centred spots on leaves",
+   "Broken neck at the panicle base",
+   "Empty or partly filled grains"
+  ],
+  "managementSteps": [
+   "Avoid excess nitrogen fertilizer",
+   "Use resistant varieties recommended locally",
+   "Keep fields drained of standing stress and weeds",
+   "Consult the Upazila Agriculture Officer quickly if neck blast appears"
+  ],
+  "datasetSource": "Curated draft from public extension guidance (not yet expert reviewed)",
+  "reviewStatus": "DRAFT",
+  "safetyNote": "Advisory only. Confirm with your Upazila Agriculture Officer before applying any treatment; follow the product label and wear protective gear."
+ },
+ {
+  "cropSlug": "rice",
+  "key": "brown_spot",
+  "nameEn": "Brown spot",
+  "nameBn": "ধানের বাদামি দাগ",
+  "cause": "Fungus (Bipolaris oryzae), linked to poor soil fertility and water stress",
+  "symptoms": [
+   "Small oval brown spots on leaves",
+   "Spots may merge and dry the leaf",
+   "Discoloured or shrivelled grains"
+  ],
+  "managementSteps": [
+   "Improve soil fertility with balanced fertilizer and compost",
+   "Avoid water stress during growth",
+   "Use healthy certified seed",
+   "Seek officer advice before any chemical treatment"
+  ],
+  "datasetSource": "Curated draft from public extension guidance (not yet expert reviewed)",
+  "reviewStatus": "DRAFT",
+  "safetyNote": "Advisory only. Confirm with your Upazila Agriculture Officer before applying any treatment; follow the product label and wear protective gear."
+ },
+ {
+  "cropSlug": "rice",
+  "key": "bacterial_leaf_blight",
+  "nameEn": "Bacterial leaf blight",
+  "nameBn": "ধানের ব্যাকটেরিয়াজনিত পাতা পোড়া",
+  "cause": "Bacterium (Xanthomonas oryzae), spreads through water and wounds after storms",
+  "symptoms": [
+   "Yellow to white stripes along leaf edges",
+   "Leaves dry out and look scorched",
+   "Milky ooze on young leaves in the morning"
+  ],
+  "managementSteps": [
+   "Drain the field and avoid flood-irrigating from infected plots",
+   "Avoid excess nitrogen",
+   "Plant resistant varieties next season",
+   "Contact the Upazila Agriculture Officer"
+  ],
+  "datasetSource": "Curated draft from public extension guidance (not yet expert reviewed)",
+  "reviewStatus": "DRAFT",
+  "safetyNote": "Advisory only. Confirm with your Upazila Agriculture Officer before applying any treatment; follow the product label and wear protective gear."
+ },
+ {
+  "cropSlug": "tomato",
+  "key": "late_blight",
+  "nameEn": "Late blight",
+  "nameBn": "টমেটোর লেট ব্লাইট",
+  "cause": "Pathogen Phytophthora infestans, spreads fast in cool wet weather",
+  "symptoms": [
+   "Large dark greasy patches on leaves",
+   "White mould under leaves in humid weather",
+   "Firm brown patches on fruit"
+  ],
+  "managementSteps": [
+   "Remove and destroy infected plants",
+   "Stake plants for airflow and avoid wetting leaves",
+   "Do not plant tomato after potato in the same plot",
+   "Ask the Upazila Agriculture Officer about approved options"
+  ],
+  "datasetSource": "Curated draft from public extension guidance (not yet expert reviewed)",
+  "reviewStatus": "DRAFT",
+  "safetyNote": "Advisory only. Confirm with your Upazila Agriculture Officer before applying any treatment; follow the product label and wear protective gear."
+ },
+ {
+  "cropSlug": "tomato",
+  "key": "leaf_curl",
+  "nameEn": "Tomato leaf curl virus",
+  "nameBn": "টমেটোর পাতা কোঁকড়ানো ভাইরাস",
+  "cause": "Virus spread by whiteflies",
+  "symptoms": [
+   "Leaves curl upward and become small and thick",
+   "Stunted plants with yellowing",
+   "Few or no fruits"
+  ],
+  "managementSteps": [
+   "Remove and destroy infected plants early",
+   "Control weeds that host whiteflies",
+   "Use yellow sticky traps and insect-proof nursery nets",
+   "Consult the Upazila Agriculture Officer about resistant varieties"
+  ],
+  "datasetSource": "Curated draft from public extension guidance (not yet expert reviewed)",
+  "reviewStatus": "DRAFT",
+  "safetyNote": "Advisory only. Confirm with your Upazila Agriculture Officer before applying any treatment; follow the product label and wear protective gear."
+ },
+ {
+  "cropSlug": "brinjal",
+  "key": "shoot_fruit_borer",
+  "nameEn": "Shoot and fruit borer",
+  "nameBn": "বেগুনের ডগা ও ফল ছিদ্রকারী পোকা",
+  "cause": "Larvae of the brinjal shoot and fruit borer moth",
+  "symptoms": [
+   "Wilting of young shoot tips",
+   "Small entry holes in fruit with frass",
+   "Damaged fruit unfit for sale"
+  ],
+  "managementSteps": [
+   "Cut and destroy wilted shoots and damaged fruits daily",
+   "Avoid continuous planting of brinjal",
+   "Use pheromone traps where available",
+   "Ask the Upazila Agriculture Officer about integrated pest management"
+  ],
+  "datasetSource": "Curated draft from public extension guidance (not yet expert reviewed)",
+  "reviewStatus": "DRAFT",
+  "safetyNote": "Advisory only. Confirm with your Upazila Agriculture Officer before applying any treatment; follow the product label and wear protective gear."
+ }
+]

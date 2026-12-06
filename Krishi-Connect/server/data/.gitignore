@@ -1,0 +1,5 @@
+# real datasets and evaluation images stay out of git
+raw/*
+!raw/.gitkeep
+ai-eval/*
+!ai-eval/.gitkeep

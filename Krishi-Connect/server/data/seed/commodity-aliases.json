@@ -1,0 +1,41 @@
+{
+ "potato": [
+  "potato"
+ ],
+ "rice": [
+  "rice"
+ ],
+ "onion": [
+  "onion"
+ ],
+ "tomato": [
+  "tomato"
+ ],
+ "brinjal": [
+  "brinjal",
+  "eggplant"
+ ],
+ "wheat": [
+  "wheat"
+ ],
+ "maize": [
+  "maize"
+ ],
+ "mustard": [
+  "mustard seed"
+ ],
+ "lentil": [
+  "lentil"
+ ],
+ "chili": [
+  "chili",
+  "chilli"
+ ],
+ "garlic": [
+  "garlic"
+ ],
+ "cabbage": [
+  "cabbage"
+ ],
+ "_note": "Case-insensitive SUBSTRING match, first slug wins. Add substrings here when import:prices reports unmatched commodities. Avoid broad words such as 'oil'."
+}
