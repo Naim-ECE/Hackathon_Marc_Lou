@@ -1,3 +1,5 @@
+## Project - 1
+
 # Krishi Connect | কৃষি কানেক্ট
 
 A Bangladesh agri marketplace: **farm inputs** (vendors list seed, fertilizer, pesticide, feed, tools) and **produce** (village agents list for farmers, bulk buyers bid, drivers deliver, the platform takes a commission). Bangla first, English toggle, mobile first.
@@ -25,6 +27,8 @@ docker compose up --build         # whole stack in Docker
 ```
 More docs: [ENV_SETUP](docs/ENV_SETUP.md) · [ARCHITECTURE](docs/ARCHITECTURE.md) · [DATASETS](docs/DATASETS.md)
 
+
+## Project 2
 
 # CropDoctor AI
 
