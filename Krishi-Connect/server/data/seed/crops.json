@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "potato",
+  "nameEn": "Potato",
+  "nameBn": "আলু",
+  "category": "vegetable"
+ },
+ {
+  "slug": "rice",
+  "nameEn": "Rice",
+  "nameBn": "চাল",
+  "category": "cereal"
+ },
+ {
+  "slug": "onion",
+  "nameEn": "Onion",
+  "nameBn": "পেঁয়াজ",
+  "category": "spice"
+ },
+ {
+  "slug": "tomato",
+  "nameEn": "Tomato",
+  "nameBn": "টমেটো",
+  "category": "vegetable"
+ },
+ {
+  "slug": "brinjal",
+  "nameEn": "Brinjal",
+  "nameBn": "বেগুন",
+  "category": "vegetable"
+ },
+ {
+  "slug": "wheat",
+  "nameEn": "Wheat",
+  "nameBn": "গম",
+  "category": "cereal"
+ },
+ {
+  "slug": "maize",
+  "nameEn": "Maize",
+  "nameBn": "ভুট্টা",
+  "category": "cereal"
+ },
+ {
+  "slug": "mustard",
+  "nameEn": "Mustard seed",
+  "nameBn": "সরিষা",
+  "category": "oilseed"
+ },
+ {
+  "slug": "lentil",
+  "nameEn": "Lentil",
+  "nameBn": "মসুর ডাল",
+  "category": "pulse"
+ },
+ {
+  "slug": "chili",
+  "nameEn": "Green chili",
+  "nameBn": "কাঁচা মরিচ",
+  "category": "spice"
+ },
+ {
+  "slug": "garlic",
+  "nameEn": "Garlic",
+  "nameBn": "রসুন",
+  "category": "spice"
+ },
+ {
+  "slug": "cabbage",
+  "nameEn": "Cabbage",
+  "nameBn": "বাঁধাকপি",
+  "category": "vegetable"
+ }
+]
